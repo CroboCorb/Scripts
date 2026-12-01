@@ -7,8 +7,7 @@ $filesToDelete = @(
     "dhturbo-neoforge-1.21.1-1.6.1.jar"
     "create_jetpack-forge-5.2.1.jar"
     "create_hypertube-0.6.1-NEOFORGE.jar"
-    "jei-1.21.1-neoforge-19.76.1.484.jar"
-    "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+    "emi-1.1.24%2B1.21.1%2Bneoforge.jar"
 )
 
 foreach ($file in $filesToDelete) {
@@ -24,7 +23,6 @@ $downloads = @(
     "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     "https://cdn.modrinth.com/data/esqWA0aQ/versions/tkTruHIA/Paraglider-neoforge-21.1.5.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     "https://cdn.modrinth.com/data/JcEFpckH/versions/9P9dNVUn/Create%20Aeronautics%20Gyroscope%20Stabilizers.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     "https://mediafilez.forgecdn.net/files/9401/116/reggadium-neoforge-1.21.1-1.3-beta.jar"
     "https://cdn.modrinth.com/data/sH9tXU9f/versions/rLn2bDVE/createliquidfuel-3.0.0-1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
@@ -33,6 +31,8 @@ $downloads = @(
     "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     "https://cdn.modrinth.com/data/ihpnEd80/versions/yJiZnWZD/createcobblestone-1.5.1%2Bneoforge-1.21.1-160.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 )
 
 foreach ($url in $downloads) {
