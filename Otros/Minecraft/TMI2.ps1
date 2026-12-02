@@ -39,6 +39,7 @@ $downloads = @(
     "https://mediafilez.forgecdn.net/files/8609/93/emicreatecompat-1.1.1.jar"
     "https://cdn.modrinth.com/data/KKb9KQzX/versions/vjb0hAWB/sable-dynamic-lights-1.21.1-2.0.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     "https://cdn.modrinth.com/data/AMCbgyVw/versions/dFBz1Le7/tipsmod-neoforge-1.21.1-21.1.3.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    "https://mediafilez.forgecdn.net/files/8295/399/sable_player_ragdoll-1.21.1-0.7.2.jar"
     "https://mediafilez.forgecdn.net/files/8281/400/ragdoll_reactions-1.21.1-0.7.0.jar"
     "https://cdn.modrinth.com/data/dWU6xUnj/versions/DkktDPvc/create-cardboarded-conveynience-1.21.1-neoforge-1.0.0.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 )
