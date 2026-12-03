@@ -51,6 +51,7 @@ $downloads = @(
     <# Distant Horizons #> "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Separate Sable Render Distance #> "https://cdn.modrinth.com/data/fJ183v3D/versions/Zdhm9p2k/SSRD-1.8.8-1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Corail Tombstone #> "https://mediafilez.forgecdn.net/files/8842/741/tombstone-neoforge-1.21.1-9.5.6.jar"
+    <# Drive by Sable #> "https://mediafilez.forgecdn.net/files/9521/524/drivebysable-r2.1.0.jar"
 )
 
 foreach ($url in $downloads) {
