@@ -11,6 +11,10 @@ $filesToDelete = @(
     "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
     "create_connected-1.3.4-mc1.21.1.jar"
     "bloodmagic-3.4.0-46-alpha.jar"
+    "createliquidfuel-3.0.0-1.21.1.jar"
+    "create-cardboarded-conveynience-1.21.1-neoforge-1.0.0.jar"
+    "mca-se-NeoForge-1.21.1-v1.0.1.jar"
+    "corpse-neoforge-1.21.1-1.1.22.jar"
 )
 
 foreach ($file in $filesToDelete) {
@@ -22,26 +26,36 @@ foreach ($file in $filesToDelete) {
 
 Write-Host ""
 
-# Mods to download
 $downloads = @(
-    "https://cdn.modrinth.com/data/R7r9n6Wu/versions/guWxFvi4/railwaysuntold-1.21.1-neoforge-1.2.2.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/esqWA0aQ/versions/tkTruHIA/Paraglider-neoforge-21.1.5.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/JcEFpckH/versions/9P9dNVUn/Create%20Aeronautics%20Gyroscope%20Stabilizers.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://mediafilez.forgecdn.net/files/9401/116/reggadium-neoforge-1.21.1-1.3-beta.jar"
-    "https://cdn.modrinth.com/data/sH9tXU9f/versions/rLn2bDVE/createliquidfuel-3.0.0-1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/ihpnEd80/versions/yJiZnWZD/createcobblestone-1.5.1%2Bneoforge-1.21.1-160.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://mediafilez.forgecdn.net/files/8609/93/emicreatecompat-1.1.1.jar"
-    "https://cdn.modrinth.com/data/KKb9KQzX/versions/vjb0hAWB/sable-dynamic-lights-1.21.1-2.0.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://cdn.modrinth.com/data/AMCbgyVw/versions/dFBz1Le7/tipsmod-neoforge-1.21.1-21.1.3.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    "https://mediafilez.forgecdn.net/files/8295/399/sable_player_ragdoll-1.21.1-0.7.2.jar"
-    "https://mediafilez.forgecdn.net/files/8281/400/ragdoll_reactions-1.21.1-0.7.0.jar"
-    "https://cdn.modrinth.com/data/dWU6xUnj/versions/DkktDPvc/create-cardboarded-conveynience-1.21.1-neoforge-1.0.0.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Railways Untold #> "https://cdn.modrinth.com/data/R7r9n6Wu/versions/guWxFvi4/railwaysuntold-1.21.1-neoforge-1.2.2.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Create Deco #> "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Create Diesel Generators #> "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Paraglider #> "https://cdn.modrinth.com/data/esqWA0aQ/versions/tkTruHIA/Paraglider-neoforge-21.1.5.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Gyroscopic Stabilizers #> "https://cdn.modrinth.com/data/JcEFpckH/versions/9P9dNVUn/Create%20Aeronautics%20Gyroscope%20Stabilizers.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Reggadium #> "https://mediafilez.forgecdn.net/files/9401/116/reggadium-neoforge-1.21.1-1.3-beta.jar"
+    <# Create Better FPS #> "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Immediately Fast #> "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Lithium #> "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Create Cobblestone #> "https://cdn.modrinth.com/data/ihpnEd80/versions/yJiZnWZD/createcobblestone-1.5.1%2Bneoforge-1.21.1-160.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# EMI #> "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# EMI - Create Compat #> "https://mediafilez.forgecdn.net/files/8609/93/emicreatecompat-1.1.1.jar"
+    <# Sable - Dynamic Lights #> "https://cdn.modrinth.com/data/KKb9KQzX/versions/vjb0hAWB/sable-dynamic-lights-1.21.1-2.0.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Tips #> "https://cdn.modrinth.com/data/AMCbgyVw/versions/dFBz1Le7/tipsmod-neoforge-1.21.1-21.1.3.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Sable - Player Ragdoll #> "https://mediafilez.forgecdn.net/files/8295/399/sable_player_ragdoll-1.21.1-0.7.2.jar"
+    <# Ragdoll Reactions #> "https://mediafilez.forgecdn.net/files/8281/400/ragdoll_reactions-1.21.1-0.7.0.jar"
+    <# Ok Zoomer #> "https://cdn.modrinth.com/data/aXf2OSFU/versions/AkPuuAgJ/ok_zoomer-neo-10.0.0-beta.13.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Continuity #> "https://cdn.modrinth.com/data/AOAMhINn/versions/E2mMwvYG/ContinuityNeoForge-3.0.12%2B1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Waystones - Sable #> "https://cdn.modrinth.com/data/BxhPGfcK/versions/Wot8Pf4C/waystonessable-1.0.7.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+
+    <##> "https://mediafilez.forgecdn.net/files/8560/617/bigtires-1.0.0-beta3.jar"
+    <##> "https://mediafilez.forgecdn.net/files/9521/524/drivebysable-r2.1.0.jar"
+    <##> "https://mediafilez.forgecdn.net/files/9925/940/create-scalable-wheels-1.2.4.jar"
+    <##> "https://mediafilez.forgecdn.net/files/7968/280/tracks-neoforge-1.21.1-1.0.1.jar"
+    <##> "https://mediafilez.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar"
+    <##> "https://mediafilez.forgecdn.net/files/8102/560/simulated_addition-1.0.2.jar"
+    <##> "https://mediafilez.forgecdn.net/files/9960/565/gadgets-and-gizmos-bundled-2.1.3.jar"
+    <##> "https://mediafilez.forgecdn.net/files/9695/356/copyfoxies-2.2.0.jar"
+    <##> "https://mediafilez.forgecdn.net/files/8974/633/interiors-0.6.1%20v3.jar"
 )
 
 foreach ($url in $downloads) {
@@ -68,5 +82,6 @@ foreach ($url in $downloads) {
 
 Write-Host ""
 Write-Host "Descargas completadas." -ForegroundColor Cyan
+Write-Host ""
 
 Read-Host "Pulsa Enter para salir"
