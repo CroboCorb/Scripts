@@ -3,7 +3,6 @@
 $ErrorActionPreference = "Stop"
 
 $filesToDelete = @(
-    "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar"
     "dhturbo-neoforge-1.21.1-1.6.1.jar"
     "create_jetpack-forge-5.2.1.jar"
     "create_hypertube-0.6.1-NEOFORGE.jar"
@@ -14,6 +13,7 @@ $filesToDelete = @(
     "createliquidfuel-3.0.0-1.21.1.jar"
     "create-cardboarded-conveynience-1.21.1-neoforge-1.0.0.jar"
     "mca-se-NeoForge-1.21.1-v1.0.1.jar"
+    "Create%20Aeronautics%20Gyroscope%20Stabilizers.jar"
     "corpse-neoforge-1.21.1-1.1.22.jar"
 )
 
@@ -46,16 +46,11 @@ $downloads = @(
     <# Ok Zoomer #> "https://cdn.modrinth.com/data/aXf2OSFU/versions/AkPuuAgJ/ok_zoomer-neo-10.0.0-beta.13.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Continuity #> "https://cdn.modrinth.com/data/AOAMhINn/versions/E2mMwvYG/ContinuityNeoForge-3.0.12%2B1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Waystones - Sable #> "https://cdn.modrinth.com/data/BxhPGfcK/versions/Wot8Pf4C/waystonessable-1.0.7.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-
-    <##> "https://mediafilez.forgecdn.net/files/8560/617/bigtires-1.0.0-beta3.jar"
-    <##> "https://mediafilez.forgecdn.net/files/9521/524/drivebysable-r2.1.0.jar"
-    <##> "https://mediafilez.forgecdn.net/files/9925/940/create-scalable-wheels-1.2.4.jar"
-    <##> "https://mediafilez.forgecdn.net/files/7968/280/tracks-neoforge-1.21.1-1.0.1.jar"
-    <##> "https://mediafilez.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar"
-    <##> "https://mediafilez.forgecdn.net/files/8102/560/simulated_addition-1.0.2.jar"
-    <##> "https://mediafilez.forgecdn.net/files/9960/565/gadgets-and-gizmos-bundled-2.1.3.jar"
-    <##> "https://mediafilez.forgecdn.net/files/9695/356/copyfoxies-2.2.0.jar"
-    <##> "https://mediafilez.forgecdn.net/files/8974/633/interiors-0.6.1%20v3.jar"
+    <# Aeroworks #> "https://mediafilez.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar"
+    <# Gadgets and Gizmos #> "https://mediafilez.forgecdn.net/files/9960/565/gadgets-and-gizmos-bundled-2.1.3.jar"
+    <# Distant Horizons #> "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Separate Sable Render Distance #> "https://cdn.modrinth.com/data/fJ183v3D/versions/Zdhm9p2k/SSRD-1.8.8-1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Corail Tombstone #> "https://mediafilez.forgecdn.net/files/8842/741/tombstone-neoforge-1.21.1-9.5.6.jar"
 )
 
 foreach ($url in $downloads) {
