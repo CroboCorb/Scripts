@@ -59,6 +59,8 @@ $downloads = @(
     <# Inventory Sort NF #> "https://mediafilez.forgecdn.net/files/7618/576/inventory_sort_neoforge-1.7-fix.jar"
     <# Lanterns Belong on Walls #> "https://cdn.modrinth.com/data/V1CFwy2A/versions/SYlUMBPO/walllanterns-3.5.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Torchmaster #> "https://mediafilez.forgecdn.net/files/8844/804/torchmaster-neoforge-1.21.1-21.1.12.jar"
+
+    <# Create: Warhorn #> "https://mediafilez.forgecdn.net/files/8834/274/createwarhorn-1.0.1.jar"
 )
 
 foreach ($url in $downloads) {
