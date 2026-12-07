@@ -13,8 +13,8 @@ $filesToDelete = @(
     "mca-se-NeoForge-1.21.1-v1.0.1.jar"
     "Create%20Aeronautics%20Gyroscope%20Stabilizers.jar"
     "corpse-neoforge-1.21.1-1.1.22.jar"
-    "emi-1.1.24%2B1.21.1%2Bneoforge.jar"
-    "emicreatecompat-1.1.1.jar"
+    "jei-1.21.1-neoforge-19.76.1.484.jar"
+    "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
 )
 
 foreach ($file in $filesToDelete) {
@@ -59,8 +59,8 @@ $downloads = @(
 
     <# Create: Warhorn #> "https://mediafilez.forgecdn.net/files/8834/274/createwarhorn-1.0.1.jar"
 
-    <# JEI #> "https://mediafilez.forgecdn.net/files/9882/346/jei-1.21.1-neoforge-19.76.1.484.jar"
-    <# MezzConfig #> "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# EMI #> "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# EMI - Create Compat #> "https://mediafilez.forgecdn.net/files/8609/93/emicreatecompat-1.1.1.jar"
 )
 
 foreach ($url in $downloads) {
