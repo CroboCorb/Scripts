@@ -6,8 +6,6 @@ $filesToDelete = @(
     "dhturbo-neoforge-1.21.1-1.6.1.jar"
     "create_jetpack-forge-5.2.1.jar"
     "create_hypertube-0.6.1-NEOFORGE.jar"
-    "jei-1.21.1-neoforge-19.76.1.484.jar"
-    "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
     "create_connected-1.3.4-mc1.21.1.jar"
     "bloodmagic-3.4.0-46-alpha.jar"
     "createliquidfuel-3.0.0-1.21.1.jar"
@@ -15,6 +13,8 @@ $filesToDelete = @(
     "mca-se-NeoForge-1.21.1-v1.0.1.jar"
     "Create%20Aeronautics%20Gyroscope%20Stabilizers.jar"
     "corpse-neoforge-1.21.1-1.1.22.jar"
+    "emi-1.1.24%2B1.21.1%2Bneoforge.jar"
+    "emicreatecompat-1.1.1.jar"
 )
 
 foreach ($file in $filesToDelete) {
