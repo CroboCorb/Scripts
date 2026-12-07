@@ -37,9 +37,6 @@ $downloads = @(
     <# Lithium #> "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Create Cobblestone #> "https://cdn.modrinth.com/data/ihpnEd80/versions/yJiZnWZD/createcobblestone-1.5.1%2Bneoforge-1.21.1-160.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 
-    <# EMI #> "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    <# EMI - Create Compat #> "https://mediafilez.forgecdn.net/files/8609/93/emicreatecompat-1.1.1.jar"
-
     <# Sable - Dynamic Lights #> "https://cdn.modrinth.com/data/KKb9KQzX/versions/vjb0hAWB/sable-dynamic-lights-1.21.1-2.0.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Tips #> "https://cdn.modrinth.com/data/AMCbgyVw/versions/dFBz1Le7/tipsmod-neoforge-1.21.1-21.1.3.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Sable - Player Ragdoll #> "https://mediafilez.forgecdn.net/files/8295/399/sable_player_ragdoll-1.21.1-0.7.2.jar"
@@ -61,6 +58,9 @@ $downloads = @(
     <# Torchmaster #> "https://mediafilez.forgecdn.net/files/8844/804/torchmaster-neoforge-1.21.1-21.1.12.jar"
 
     <# Create: Warhorn #> "https://mediafilez.forgecdn.net/files/8834/274/createwarhorn-1.0.1.jar"
+
+    <# JEI #> "https://mediafilez.forgecdn.net/files/9882/346/jei-1.21.1-neoforge-19.76.1.484.jar"
+    <# MezzConfig #> "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 )
 
 foreach ($url in $downloads) {
