@@ -62,6 +62,8 @@ $downloads = @(
 
     <# EMI #> "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# EMI - Create Compat #> "https://mediafilez.forgecdn.net/files/8609/93/emicreatecompat-1.1.1.jar"
+
+    <# Charcoal Block #> "https://cdn.modrinth.com/data/MRrHFOwk/versions/cfdWAQlo/charcoal_plus-1.5.0-neoforge-1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 )
 
 foreach ($url in $downloads) {
