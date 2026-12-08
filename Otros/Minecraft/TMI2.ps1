@@ -15,6 +15,7 @@ $filesToDelete = @(
     "corpse-neoforge-1.21.1-1.1.22.jar"
     "jei-1.21.1-neoforge-19.76.1.484.jar"
     "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+    "createaddition-1.7.2.jar"
 )
 
 foreach ($file in $filesToDelete) {
