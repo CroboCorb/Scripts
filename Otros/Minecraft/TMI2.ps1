@@ -71,6 +71,7 @@ $downloads = @(
     <# Create: Cardan Shafts (0.1.6) #> "https://mediafilez.forgecdn.net/files/8146/378/create_cardan_shafts-0.1.6.jar"
 
     <# Create: Ultimate Factory (2.2.4) #> "https://mediafilez.forgecdn.net/files/8038/954/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
+    <# Custom NPCs: Neoforge #> "https://cdn.modrinth.com/data/vFAmwl6B/versions/5gdSEvLv/CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 )
 
 foreach ($url in $downloads) {
