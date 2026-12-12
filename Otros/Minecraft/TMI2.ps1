@@ -21,6 +21,7 @@ $filesToDelete = @(
     "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar"
     "sable_player_ragdoll-1.21.1-0.7.2.jar"
     "ragdoll_reactions-1.21.1-0.7.0.jar"
+    "SSRD-1.8.8-1.21.1.jar"
 )
 
 foreach ($file in $filesToDelete) {
@@ -54,7 +55,7 @@ $downloads = @(
     <# Aeroworks (1.5.0) #> "https://mediafilez.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar"
     <# Gadgets and Gizmos (2.1.3) #> "https://mediafilez.forgecdn.net/files/9960/565/gadgets-and-gizmos-bundled-2.1.3.jar"
     <# Distant Horizons (3.4.1) #> "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
-    <# Separate Sable Render Distance (1.8.8) #> "https://cdn.modrinth.com/data/fJ183v3D/versions/Zdhm9p2k/SSRD-1.8.8-1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Separate Sable Render Distance (2.1.1) #> "https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Corail Tombstone (9.5.6) #> "https://mediafilez.forgecdn.net/files/8842/741/tombstone-neoforge-1.21.1-9.5.6.jar"
     <# Drive by Sable (r2.1.0) #> "https://mediafilez.forgecdn.net/files/9521/524/drivebysable-r2.1.0.jar"
     
