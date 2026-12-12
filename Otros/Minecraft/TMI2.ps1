@@ -18,6 +18,7 @@ $filesToDelete = @(
     "createaddition-1.7.2.jar"
 
     <# Sección de versiones de mod antiguas #>
+    "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar"
     "sable_player_ragdoll-1.21.1-0.7.2.jar"
     "ragdoll_reactions-1.21.1-0.7.0.jar"
 )
