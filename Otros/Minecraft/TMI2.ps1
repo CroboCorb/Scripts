@@ -16,6 +16,7 @@ $filesToDelete = @(
     "jei-1.21.1-neoforge-19.76.1.484.jar"
     "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
     "createaddition-1.7.2.jar"
+    "acedium-0.4.2+mc1.21.1.jar"
 
     <# Sección de versiones de mod antiguas #>
     "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar"
@@ -74,6 +75,14 @@ $downloads = @(
 
     <# Create: Ultimate Factory (2.2.4) #> "https://mediafilez.forgecdn.net/files/8038/954/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
     <# Custom NPCs: Neoforge #> "https://cdn.modrinth.com/data/vFAmwl6B/versions/5gdSEvLv/CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+
+    <# ModernFix #> "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Dynamic FPS #> "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Cloth Config V15 API #> "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Entity Culling #> "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Create: Mobile Packages #> "https://cdn.modrinth.com/data/1vXRfEHZ/versions/xSPt2JXH/create_mobile_packages-1.21.1-0.7.8.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Create: Stressbound #> "https://cdn.modrinth.com/data/DtA4C6Hk/versions/OSTDA4hH/create_stressbound-1.2.11.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    <# Create: Powerloader #> "https://cdn.modrinth.com/data/wPQ6GgFE/versions/3Y4r0ItR/create_power_loader-2.0.5-mc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 )
 
 foreach ($url in $downloads) {
