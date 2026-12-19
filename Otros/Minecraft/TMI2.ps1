@@ -83,7 +83,9 @@ $downloads = @(
     <# Create: Mobile Packages #> "https://cdn.modrinth.com/data/1vXRfEHZ/versions/xSPt2JXH/create_mobile_packages-1.21.1-0.7.8.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Create: Stressbound #> "https://cdn.modrinth.com/data/DtA4C6Hk/versions/OSTDA4hH/create_stressbound-1.2.11.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
     <# Create: Powerloader #> "https://cdn.modrinth.com/data/wPQ6GgFE/versions/3Y4r0ItR/create_power_loader-2.0.5-mc1.21.1.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
+    
     <# NEOTinker Leveling #> "https://mediafilez.forgecdn.net/files/9862/904/tinkerleveling-1.0.0.jar"
+    <# Diagonal Fences #> "https://mediafilez.forgecdn.net/files/5918/197/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
 )
 
 foreach ($url in $downloads) {
