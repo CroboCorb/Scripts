@@ -86,6 +86,7 @@ $downloads = @(
     
     <# NEOTinker Leveling #> "https://mediafilez.forgecdn.net/files/9862/904/tinkerleveling-1.0.0.jar"
     <# Diagonal Fences #> "https://mediafilez.forgecdn.net/files/5918/197/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
+    <# PuzzlesLib #> "https://mediafilez.forgecdn.net/files/5838/627/PuzzlesLib-v21.1.22-1.21.1-NeoForge.jar"
 )
 
 foreach ($url in $downloads) {
