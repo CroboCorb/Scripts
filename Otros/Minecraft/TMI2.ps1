@@ -23,7 +23,6 @@ $filesToDelete = @(
     "sable_player_ragdoll-1.21.1-0.7.2.jar"
     "ragdoll_reactions-1.21.1-0.7.0.jar"
     "SSRD-1.8.8-1.21.1.jar"
-    "sable-neoforge-1.21.1-2.0.7.jar"
 )
 
 foreach ($file in $filesToDelete) {
@@ -88,8 +87,6 @@ $downloads = @(
     <# NEOTinker Leveling #> "https://mediafilez.forgecdn.net/files/9862/904/tinkerleveling-1.0.0.jar"
     <# Diagonal Fences #> "https://mediafilez.forgecdn.net/files/5918/197/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
     <# PuzzlesLib #> "https://mediafilez.forgecdn.net/files/5838/627/PuzzlesLib-v21.1.22-1.21.1-NeoForge.jar"
-
-    <# Sable 2.0.7 #> "https://cdn.modrinth.com/data/T9PomCSv/versions/vmXpTRHT/sable-neoforge-1.21.1-2.0.7.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"
 )
 
 foreach ($url in $downloads) {
